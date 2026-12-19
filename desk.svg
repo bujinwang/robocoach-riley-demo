@@ -1,0 +1,35 @@
+<svg class="scene" preserveAspectRatio="xMaxYMax meet" viewBox="0 0 550 300" aria-hidden="true">
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#a7c9ff"/><stop offset="1" stop-color="#ecf4ff"/></linearGradient>
+<linearGradient id="file" x2=".14" y2="1"><stop stop-color="#ffdb87"/><stop offset="1" stop-color="#f6b44d"/></linearGradient>
+<linearGradient id="wood"><stop stop-color="#dae6ff" stop-opacity="0"/><stop offset=".33" stop-color="#c2d6fa"/><stop offset="1" stop-color="#c5d9fa"/></linearGradient>
+<clipPath id="glass"><path d="M208 215v-76a116 116 0 0 1 232 0v76z"/></clipPath>
+</defs>
+<path fill="#fff" opacity=".74" d="M197 224v-86a127 127 0 0 1 254 0v86z"/>
+<g clip-path="url(#glass)"><path fill="url(#wall)" d="M175 0h300v250H175z"/>
+<circle cx="370" cy="87" r="32" fill="#ffdf95"/>
+<g fill="#f8fbff"><path d="M213 91q6-9 20-8 11-22 31-20 15-1 23 15 19-3 24 13zM342 117q6-9 22-7 6-12 21-10 20-25 38-3 18-2 26 20Z"/></g>
+<path d="M171 178Q215 95 290 137T462 98v120H171Z" fill="#a3bfdc"/><path d="M198 157Q262 113 337 159T455 134v90H198Z" fill="#7da8cd"/><path d="M213 194Q318 189 413 149T490 159V224H200Z" fill="#7bbabc"/>
+<path stroke="#f2f7ff" stroke-width="8" d="M324 22v194m-120-81h240"/></g>
+<rect x="176" y="210" width="294" height="11" rx="5" fill="#ffffff"/>
+<path fill="url(#wood)" d="M0 221H550V300H0Z"/>
+<ellipse fill="#9eb9e1" opacity=".7" cx="309" cy="264" rx="210" ry="15"/>
+<g stroke="#397669" fill="none" stroke-width="4"><path d="M462 201q-17-65-40-81m38 80q-7-72 23-109m-21 106q8-44 43-61m-44 69q-19-35-54-46"/></g>
+<path d="M440 144q-42-2-51-53 48-2 51 53" fill="#5caa8b"/><path d="M439 144q-35-4-50-53Z" fill="#388a7d"/>
+<path d="M454 156q-34-45-11-97 38 38 11 97" fill="#86bf95"/><path d="M454 156q-34-45-11-97Z" fill="#59a389"/>
+<path d="M465 135q-2-54 44-68-1 51-44 68" fill="#358172"/><path d="M465 135q-2-54 44-68Z" fill="#58a087"/>
+<path d="M477 166q4-42 62-45-11 46-62 45" fill="#72b289"/><path d="M477 166q4-42 62-45Z" fill="#509b7c"/>
+<path d="M448 184q-48-1-62-38 49-2 62 38" fill="#337d70"/><path d="M474 186q29-28 56-13-23 24-56 13" fill="#438b73"/>
+<path d="M420 187h85l-12 64q-2 10-11 10h-39q-10 0-12-9Z" fill="#d98560"/><path d="M427 191h55l-7 59q-1 11-12 11h-20q-10 0-12-9Z" fill="#efab7e"/><rect x="413" y="182" width="98" height="16" rx="5" fill="#f5b48d"/>
+<g transform="translate(7 -6)">
+<path d="M131 257l-20-127q-1-14 12-14h69q8 0 18 14h120q13 0 14 14l16 113Z" fill="#d98d30"/>
+<g transform="rotate(-10 219 170)"><rect x="158" y="70" width="140" height="168" rx="6" fill="#5884dc"/><rect x="168" y="80" width="122" height="163" rx="5" fill="#f3f7ff"/></g>
+<g transform="rotate(6 271 150)"><rect x="206" y="79" width="132" height="151" rx="5" fill="#d3def5"/><rect x="211" y="76" width="132" height="152" rx="6" fill="#fff"/>
+<g stroke-linecap="round" stroke-width="6" stroke="#b6c9ed"><path d="M234 100h44" stroke="#537fd5"/><path d="M234 117h81m-81 13h81m-81 13h67"/></g><path d="M312 88v24q0 9-8 9t-8-9V76q0-10 11-10t11 10v30" stroke="#5579be" stroke-width="4" fill="none"/></g>
+<path d="M130 256l22-108q2-9 13-9h72q6 0 11 7l6 10h118q11 0 9 10l-19 92q-1 9-13 9H140q-12 0-10-11" fill="#feebac"/>
+<path d="M130 256l22-104q2-9 13-9h72q6 0 11 7l6 10h117q11 0 9 10l-19 89q-2 10-13 10H139q-11-1-9-13" fill="url(#file)"/>
+<rect x="205" y="193" width="93" height="34" rx="5" fill="#fffae8" transform="skewX(-12) translate(45 0)"/><path d="M224 205h51m-53 11h37" stroke-linecap="round" stroke="#d5b581" stroke-width="4"/>
+</g>
+<g transform="translate(40 225)"><path d="M0 25l32-20h95l-26 30H6Z" fill="#32549c"/><path d="M4 21h102v12H4Z" fill="#f2f4ff"/><path d="M0 18L29 0h110l-31 23H0Z" fill="#577cd1"/><path d="M0 18h107l2 5H0Z" fill="#3f67ba"/><path d="M108 23l31-23v12l-32 23Z" fill="#4567a8"/><path d="M66 10v21l8-4 7 4V10Z" fill="#f08b52"/></g>
+<g transform="rotate(-8 356 277)"><path d="M292 274h105v8H292Z" fill="#4267bb"/><path d="M292 274l-19 4 19 4Z" fill="#d9a476"/><path d="M281 276l-8 2 8 2Z" fill="#334066"/><path d="M387 274h6v8h-6z" fill="white"/><path d="M393 274h10q5 4 0 8h-10Z" fill="#e88570"/></g>
+</svg>

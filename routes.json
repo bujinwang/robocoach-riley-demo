@@ -1,0 +1,357 @@
+[
+  [
+    "screenshots/00-login.png",
+    "/login",
+    "guest"
+  ],
+  [
+    "screenshots/company_admin/01-dashboard.png",
+    "/core/dashboard",
+    "company admin"
+  ],
+  [
+    "screenshots/company_admin/02-user.png",
+    "/core/user",
+    "company admin"
+  ],
+  [
+    "screenshots/company_admin/03-settings.png",
+    "/core/settings",
+    "company admin"
+  ],
+  [
+    "screenshots/job_coach/01-dashboard.png",
+    "/core/dashboard",
+    "job coach"
+  ],
+  [
+    "screenshots/job_coach/02-schedule.png",
+    "/core/schedule",
+    "job coach"
+  ],
+  [
+    "screenshots/job_coach/03-chat.png",
+    "/core/chat",
+    "job coach"
+  ],
+  [
+    "screenshots/job_coach/04-settings.png",
+    "/core/settings",
+    "job coach"
+  ],
+  [
+    "screenshots/line_manager/01-dashboard.png",
+    "/core/dashboard",
+    "line manager"
+  ],
+  [
+    "screenshots/line_manager/02-schedule.png",
+    "/core/schedule",
+    "line manager"
+  ],
+  [
+    "screenshots/line_manager/03-chat.png",
+    "/core/chat",
+    "line manager"
+  ],
+  [
+    "screenshots/line_manager/04-settings.png",
+    "/core/settings",
+    "line manager"
+  ],
+  [
+    "screenshots/participant/01-checkin-mood.png",
+    "/checkin",
+    "participant"
+  ],
+  [
+    "screenshots/participant/02-dashboard.png",
+    "/core/dashboard",
+    "participant"
+  ],
+  [
+    "screenshots/participant/03-schedule.png",
+    "/core/schedule",
+    "participant"
+  ],
+  [
+    "screenshots/participant/04-chat.png",
+    "/core/chat",
+    "participant"
+  ],
+  [
+    "screenshots/participant/05-settings.png",
+    "/core/settings",
+    "participant"
+  ],
+  [
+    "screenshots/guardian/01-dashboard.png",
+    "/core/dashboard",
+    "guardian"
+  ],
+  [
+    "screenshots/guardian/02-schedule.png",
+    "/core/schedule",
+    "guardian"
+  ],
+  [
+    "screenshots/guardian/03-chat.png",
+    "/core/chat",
+    "guardian"
+  ],
+  [
+    "screenshots/guardian/04-settings.png",
+    "/core/settings",
+    "guardian"
+  ],
+  [
+    "screenshots/modules-tnds/01-dashboard.png",
+    "/modules/TNDS",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/02-active-folder-table.png",
+    "/modules/TNDS-table",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/03-performance.png",
+    "/modules/TNDS-performance",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/04-error-reports.png",
+    "/modules/TNDS-error-report",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/05-intake.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/06-cover.png",
+    "/modules/TNDS-cover",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/07-preparation.png",
+    "/modules/TNDS-preparation",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/08-scanning.png",
+    "/modules/TNDS-scanning",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/09-verification.png",
+    "/modules/TNDS-verification",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/10-quality-control.png",
+    "/modules/TNDS-QC",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/11-large-format-scanning.png",
+    "/modules/TNDS-lf-scanning",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/12-checkout.png",
+    "/modules/TNDS-checkout",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/13-receiving.png",
+    "/modules/TNDS-receiving",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/14-physical-data-location.png",
+    "/modules/TNDS-location",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/15-physical-data-station.png",
+    "/modules/TNDS-station",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/16-physical-data-delivery.png",
+    "/modules/TNDS-delivery_service",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/01-dashboard.png",
+    "/modules/FD",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/02-intake.png",
+    "/modules/FD-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/03-expedite.png",
+    "/modules/FD-expedite",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/04-receiving.png",
+    "/modules/FD-receiving",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/05-preparation.png",
+    "/modules/FD-preparation",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/06-scanning.png",
+    "/modules/FD-scanning",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/07-processing.png",
+    "/modules/FD-processing",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/08-quality-control.png",
+    "/modules/FD-QC",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/09-checkout.png",
+    "/modules/FD-checkout",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/10-physical-data-location.png",
+    "/modules/FD-location",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/11-physical-data-station.png",
+    "/modules/FD-station",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/12-physical-data-delivery.png",
+    "/modules/FD-delivery_service",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-qa/01-home.png",
+    "/modules/QA",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-qa/02-admin-view.png",
+    "/modules/QA-admin",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-qa/03-results.png",
+    "/modules/QA-results",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-qa/04-summary.png",
+    "/modules/QA-summary",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-dataentry/01-home.png",
+    "/modules/DataEntry",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-dataentry/02-upload.png",
+    "/modules/DataEntry-upload",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-bodycam/01-import-file.png",
+    "/modules/Bodycam",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-bodycam/02-statistics.png",
+    "/modules/Bodycam-stats",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-bodycam/03-locations.png",
+    "/modules/Bodycam-location",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-bodycam/04-cases.png",
+    "/modules/Bodycam-management",
+    "job coach"
+  ],
+  [
+    "screenshots/company_admin/modals/alternate-company-assignment.png",
+    "/core/user",
+    "company admin"
+  ],
+  [
+    "screenshots/company_admin/modals/module-customer-access.png",
+    "/core/user",
+    "company admin"
+  ],
+  [
+    "screenshots/company_admin/modals/alter-module-assignments.png",
+    "/core/user",
+    "company admin"
+  ],
+  [
+    "screenshots/company_admin/modals/alter-user-assignments.png",
+    "/core/user",
+    "company admin"
+  ],
+  [
+    "screenshots/company_admin/modals/invite-users.png",
+    "/core/user",
+    "company admin"
+  ],
+  [
+    "screenshots/modules-tnds/17-intake-new-customer-modal.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/18-intake-customer-TEST4-orders.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/19-intake-new-order-form.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-fd/13-intake-customer-TN-orders.png",
+    "/modules/FD-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/20-intake-order-expanded-boxes.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/21-intake-order-print-menu.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ],
+  [
+    "screenshots/modules-tnds/22-intake-print-labels-modal.png",
+    "/modules/TNDS-intake",
+    "job coach"
+  ]
+]
