@@ -39,6 +39,10 @@ function showHelp(key){
  open(title,`<div class="rhead">${riley()}<div><h3>Riley · AI demo</h3><p>Simulated reply · Only on this device</p></div></div><p class="reply">${esc(text)}</p><p class="fine">${source}</p><div class="actions">${actions}</div>`)
 }
 function showCompare(n){
+ if(location.protocol!=='file:'){
+  location.href='Compare.html#'+n;
+  return;
+ }
  const path=shots[n][0];
  open('Original Dev2 capture',`<p>${esc(titles[n])} · ${roleName(n)}</p><img class="original" alt="Original RoboCoach screen for comparison" src="../dev2-page-review-2026-12-18/${path}"><p class="fine">Local reference · ${esc(path)}</p>${id===73?link(n,'Open redesign','arrow-right','mainBtn'):b('close','Back to redesign','arrow-left','mainBtn')}`);
  $('.original').onerror=e=>{e.target.replaceWith('The reference folder is separate. Open this file next to your original capture package to compare.')};

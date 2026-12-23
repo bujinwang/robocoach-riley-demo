@@ -1,8 +1,8 @@
 # RoboCoach with Riley
 
-Open **RoboCoach.html** in a modern browser. The participant demo works offline without installation. Use **Explore demo** to select a role or work area. Open **Compare.html** to place the original and redesigned screens side by side.
+Open the [interactive demo](https://bujinwang.github.io/robocoach-riley-demo/) or the [71-screen gallery](https://bujinwang.github.io/robocoach-riley-demo/Compare.html). For offline use, open **RoboCoach.html** in a modern browser. The participant demo works offline without installation. Use **Explore demo** to select a role or work area. Open **Compare.html** to place the original and redesigned screens side by side.
 
-The original Dev2 captures remain in the separate sibling directory `../dev2-page-review-2026-12-18/screenshots/`. Keep the two folders together to use the original-image links. The redesigned screens, role previews and Riley interactions are available without that directory.
+The original Dev2 captures remain in the separate sibling directory `../dev2-page-review-2026-12-18/screenshots/`. For offline comparison, keep the two folders together. On the hosted gallery, use the original screenshots folder picker to view your local captures alongside the redesigns. The reference files stay in your browser. The redesigned screens, role previews and Riley interactions are available without that directory.
 
 ## Three paths to try
 

@@ -3,7 +3,7 @@ const all=Array.from({length:71},(_,i)=>i+1),groups=['Participant','TNDS','Job C
 function gallery(q=''){
  const result=groups.filter(g=>scope==='All screens'||g===scope).map(g=>{
  const ns=all.filter(n=>group(n)===g&&(titles[n]+' '+g+' '+shots[n][1]).toLowerCase().includes(q.toLowerCase()));
- return ns.length?`<section><h2>${g} <small>· ${ns.length}</small></h2><div class="gallery">${ns.map(n=>'<div class="gItem">'+link(n,'<span>'+titles[n]+'<small>'+([35,36,37,48,51].includes(n)?'Error recovery':n===59?'Unavailable':n>=60?'Detail view':'Screen '+n)+'</small></span>'+I('chevron-right'),'','entry')+b('original:'+n,'View original','eye','compare')+'</div>').join('')}</div></section>`:''
+ return ns.length?`<section><h2>${g} <small>· ${ns.length}</small></h2><div class="gallery">${ns.map(n=>'<div class="gItem">'+link(n,'<span>'+titles[n]+'<small>'+([35,36,37,48,51].includes(n)?'Error recovery':n===59?'Unavailable':n>=60?'Detail view':'Screen '+n)+'</small></span>'+I('chevron-right'),'','entry')+b('original:'+n,location.protocol==='file:'?'View original':'Compare designs','eye','compare')+'</div>').join('')}</div></section>`:''
  }).join('');return result||'<p>No screens match. Try a different search.</p>'
 }
 function explore(){return heading('Explore the redesign','71 captured states · Fictional data · No live connections',link(14,'Back to my day','arrow-left'))+
